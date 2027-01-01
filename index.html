@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SULTAN BURGER — Menyu va Yetkazib berish</title>
+  <meta name="description" content="Sultan Burger (@sultan_burger23) rasmiy link-in-bio sayti. Onlayn menyu, Har Juma 2+1 aksiya, Gastranom va Kambinat filiallariga tezkor qo'ng'iroq." />
+  <meta property="og:title" content="SULTAN BURGER — Qirollik ta'mi" />
+  <meta property="og:description" content="Burgerlar, pitsa, setlar va shirinliklar. Tezkor yetkazib berish xizmati." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0D0D0F" />
+
+  <!-- Fonts: Unbounded (bold display) + Inter (crisp mobile body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ==================== VIEW 1: BOSH SAHIFA ==================== -->
+    <main id="view-home" class="view view--active" aria-label="Asosiy sahifa">
+      <!-- Story Progress Bar (3-shablon) -->
+      <div class="story-bars" id="story-bars" aria-hidden="true"></div>
+
+      <!-- Sticky Ixcham Header (1 + 3 shablon uyg'unligi) -->
+      <header class="site-header">
+        <a href="#home" class="brand-lockup" aria-label="Sultan Burger bosh sahifa">
+          <span class="brand-avatar-wrap">
+            <img src="assets/logo.png" alt="Sultan Burger logotipi" class="brand-avatar" />
+          </span>
+          <span class="brand-meta">
+            <span class="brand-name">SULTAN BURGER</span>
+            <span class="brand-status" id="brand-status">
+              <span class="status-dot"></span>
+              <span id="status-text">Ochiq · 10:00–02:00</span>
+            </span>
+          </span>
+        </a>
+
+        <button type="button" class="header-menu-btn" data-open-menu="all">
+          Menyu
+        </button>
+      </header>
+
+      <!-- HERO: Royal Center Spotlight Carousel (1-shablon) + Story vibe (3-shablon) -->
+      <section class="hero-section" aria-label="Mashhur taomlar karuseli">
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <div class="carousel-stage" id="hero-carousel" tabindex="0" aria-roledescription="carousel">
+          <button type="button" class="carousel-arrow carousel-arrow--prev" id="hero-prev" aria-label="Oldingi taom">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+
+          <div class="carousel-track" id="hero-track">
+            <!-- JS renders spotlight center card + side peeks -->
+          </div>
+
+          <button type="button" class="carousel-arrow carousel-arrow--next" id="hero-next" aria-label="Keyingi taom">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <!-- Active Slide Copy -->
+        <div class="hero-info" id="hero-info">
+          <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Karusel slaydlari"></div>
+          <h1 class="hero-title" id="hero-title">Double Sultan</h1>
+          <div class="hero-price-row">
+            <span class="hero-price-pill" id="hero-price">32 000 so'm</span>
+            <span class="hero-tag" id="hero-tag">XIT #1</span>
+          </div>
+          <p class="hero-subtitle" id="hero-subtitle">Ikki qavat shirali mol go'shti, eritilgan chedder va maxsus sous</p>
+        </div>
+
+        <!-- Story-style Quick Categories (3-shablon) -->
+        <div class="story-cats" id="story-cats" aria-label="Tezkor kategoriyalar"></div>
+
+        <!-- Primary Action Row -->
+        <div class="hero-actions">
+          <button type="button" class="btn btn--gold btn--lg btn--grow" data-open-menu="all">
+            <span>To'liq menyuni ko'rish</span>
+          </button>
+          <button type="button" class="btn btn--icon-gold" data-open-call aria-label="Qo'ng'iroq qilish">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Promo Banner: Har Juma 2+1 Aksiya -->
+      <section class="section promo-section">
+        <div class="promo-card" id="promo-card">
+          <div class="promo-content">
+            <span class="promo-eyebrow" id="promo-badge">HAR JUMA AKSIYA</span>
+            <h2 class="promo-title" id="promo-title">2 + 1 AKSIYA</h2>
+            <p class="promo-sub" id="promo-sub">2 ta burger yoki set buyurtma qiling — 3-chisini sovg'a sifatida oling!</p>
+            <button type="button" class="promo-cta" data-open-menu="lunchbox">Lunch Boxlarni ko'rish</button>
+          </div>
+          <div class="promo-visual" aria-hidden="true">
+            <img src="assets/combo.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Xit Taomlar Preview -->
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">Xit taomlar</h2>
+          <button type="button" class="section-link" data-open-menu="all">Barchasi (58 ta)</button>
+        </div>
+        <div class="hit-grid" id="hit-grid"></div>
+      </section>
+
+      <!-- Lunch Box & Chegirmali Setlar (individual cards) -->
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">Lunch Box — Chegirma</h2>
+          <button type="button" class="section-link" data-open-menu="lunchbox">Hammasini ko'rish</button>
+        </div>
+        <div class="hit-grid" id="home-lunchbox-grid"></div>
+      </section>
+
+      <!-- Dessert Setlar (individual cards) -->
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-title">Dessert Setlar</h2>
+          <button type="button" class="section-link" data-open-menu="dessert">Hammasini ko'rish</button>
+        </div>
+        <div class="hit-grid" id="home-dessert-grid"></div>
+        <div class="home-menu-cta-wrap">
+          <button type="button" class="btn btn--outline btn--full" data-open-menu="all">
+            To'liq menyu katalogi (58 ta taom)
+          </button>
+        </div>
+      </section>
+
+      <!-- Filiallar & Manzil -->
+      <section class="section" id="branches-section">
+        <div class="section-head">
+          <h2 class="section-title">Filiallarimiz</h2>
+          <span class="section-note">2 ta manzil</span>
+        </div>
+        <div class="branch-list" id="branch-list"></div>
+      </section>
+
+      <!-- Pastki Buyurtma Berish & Qo'ng'iroq Bo'limi -->
+      <section class="section order-cta-section" id="order-section">
+        <div class="order-card">
+          <div class="order-crown" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm0 2h14v2H5v-2z"/></svg>
+          </div>
+          <h2 class="order-title">Qo'ng'iroq qilib buyurtma bering</h2>
+          <p class="order-sub">Issiq holda 25–35 daqiqada eshigingizgacha yetkazib beramiz. O'zingizga yaqin filialni tanlang:</p>
+
+          <div class="order-phones" id="order-phones"></div>
+
+          <a href="https://www.instagram.com/sultan_burger23/" target="_blank" rel="noopener noreferrer" class="ig-link-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Instagram: @sultan_burger23</span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>© 2027 <strong>SULTAN BURGER</strong> · Ta'mda sultonlik davri</p>
+        <p class="demo-note" data-credits>58 ta taom · Suratlar: Wikimedia Commons va TheMealDB ochiq bazalari</p>
+      </footer>
+    </main>
+
+    <!-- ==================== VIEW 2: ALOHIDA MENYU KATALOGI ==================== -->
+    <section id="view-menu" class="view" aria-label="To'liq menyu katalogi" hidden>
+      <header class="catalog-header">
+        <div class="catalog-top">
+          <button type="button" class="icon-btn" id="back-home-btn" aria-label="Bosh sahifaga qaytish">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="catalog-title-wrap">
+            <h1 class="catalog-title">Menyu Katalogi</h1>
+            <span class="catalog-count" id="catalog-count">58 ta taom</span>
+          </div>
+          <button type="button" class="icon-btn cart-trigger" id="catalog-cart-btn" aria-label="Savatni ochish">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="badge-dot" id="header-cart-badge" hidden>0</span>
+          </button>
+        </div>
+
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="menu-search" class="search-input" placeholder="Taom qidirish (masalan: burger, pitsa)..." autocomplete="off" />
+        </div>
+
+        <!-- Sticky Horizontal Category Pills -->
+        <nav class="cat-pills" id="cat-pills" aria-label="Kategoriyalar"></nav>
+      </header>
+
+      <div class="catalog-body">
+        <div id="catalog-groups"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>Bu qidiruv bo'yicha taom topilmadi.</p>
+          <button type="button" class="btn btn--outline" id="reset-filter-btn">Barcha taomlarni ko'rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STICKY BOTTOM NAV (THUMB ZONE) ==================== -->
+    <nav class="bottom-nav" aria-label="Asosiy navigatsiya">
+      <button type="button" class="bnav-item is-active" id="bnav-home" data-nav="home">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Asosiy</span>
+      </button>
+      <button type="button" class="bnav-item" id="bnav-menu" data-nav="menu">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+        <span>Menyu</span>
+      </button>
+      <button type="button" class="bnav-item bnav-item--call" data-open-call>
+        <span class="bnav-call-circle">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <span>Qo'ng'iroq</span>
+      </button>
+      <button type="button" class="bnav-item" id="bnav-cart" data-open-cart>
+        <span class="bnav-icon-wrap">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge-dot" id="bnav-cart-badge" hidden>0</span>
+        </span>
+        <span>Savat</span>
+      </button>
+    </nav>
+
+    <!-- ==================== MODAL: TAOM TAFSILOTI ==================== -->
+    <div class="sheet-backdrop" id="item-modal" hidden>
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modal-item-name">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <button type="button" class="sheet-close" data-close-modal="item-modal" aria-label="Yopish">✕</button>
+        <div class="modal-food-img-wrap">
+          <img id="modal-item-img" src="assets/burger.jpg" alt="" />
+          <span class="food-badge" id="modal-item-badge" hidden></span>
+        </div>
+        <div class="modal-food-body">
+          <div class="modal-title-row">
+            <h3 id="modal-item-name">Double Sultan</h3>
+            <span class="modal-weight" id="modal-item-weight">340 g</span>
+          </div>
+          <p class="modal-desc" id="modal-item-desc"></p>
+          <div class="variant-picker" id="modal-variants" hidden>
+            <span class="variant-label">O'lchamni tanlang:</span>
+            <div class="variant-chips" id="modal-variant-chips"></div>
+          </div>
+          <div class="modal-footer-row">
+            <div class="modal-price-wrap">
+              <span class="modal-old-price" id="modal-item-old-price" hidden></span>
+              <div class="modal-price" id="modal-item-price">32 000 so'm</div>
+            </div>
+            <button type="button" class="btn btn--gold" id="modal-add-btn">Savatga qo'shish</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== MODAL: SAVAT ==================== -->
+    <div class="sheet-backdrop" id="cart-modal" hidden>
+      <div class="sheet sheet--tall" role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="sheet-head">
+          <h3 id="cart-modal-title">Sizning savatingiz</h3>
+          <button type="button" class="sheet-close-inline" data-close-modal="cart-modal" aria-label="Yopish">✕</button>
+        </div>
+        <div class="cart-list" id="cart-list"></div>
+        <div class="cart-summary" id="cart-summary">
+          <div class="cart-total-row">
+            <span>Jami summa:</span>
+            <strong id="cart-total">0 so'm</strong>
+          </div>
+          <p class="cart-hint">Buyurtmani rasmiylashtirish uchun o'zingizga qulay filialga qo'ng'iroq qiling:</p>
+          <div class="cart-actions" id="cart-call-actions"></div>
+          <button type="button" class="btn btn--ghost-sm" id="clear-cart-btn">Savatni tozalash</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== MODAL: FILIALGA QO'NG'IROQ ==================== -->
+    <div class="sheet-backdrop" id="call-modal" hidden>
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="call-modal-title">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="sheet-head">
+          <h3 id="call-modal-title">Filialni tanlang</h3>
+          <button type="button" class="sheet-close-inline" data-close-modal="call-modal" aria-label="Yopish">✕</button>
+        </div>
+        <p class="call-modal-sub">Qaysi filialga qo'ng'iroq qilmoqchisiz?</p>
+        <div class="call-branch-list" id="call-branch-list"></div>
+      </div>
+    </div>
+
+    <!-- Toast Feedback -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
